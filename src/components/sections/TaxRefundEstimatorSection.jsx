@@ -213,7 +213,7 @@ export default function TaxRefundEstimatorSection() {
               <div className="mt-5 flex items-start gap-2 border-t border-gray-100 pt-4">
                 <Info className="mt-0.5 h-3.5 w-3.5 flex-shrink-0 text-gray-400" />
                 <p className="text-xs leading-relaxed text-gray-400">
-                  This is a simplified estimate only, based on 2024-25 Australian resident tax
+                  This is a simplified estimate only, based on 2025-26 Australian resident tax
                   rates. It does not include Medicare levy, HELP repayments, offsets or other
                   factors. For an accurate assessment, get in touch and we can review your situation
                   in more detail.
