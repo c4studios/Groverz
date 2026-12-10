@@ -49,7 +49,7 @@ export default function SiteHeader({ activePageKey }) {
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-[#1e1b4b]/95 backdrop-blur-md">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-4 sm:h-24 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-4 md:gap-3 lg:gap-6 sm:h-24 sm:px-6 lg:px-8">
 
         {/* ── Logo with scroll-unroll animation ── */}
         <Link
@@ -149,7 +149,7 @@ export default function SiteHeader({ activePageKey }) {
               key={pageKey}
               to={getPagePath(pageKey)}
               onMouseEnter={handleNavEnter}
-              className={`relative z-10 rounded-full px-4 py-2 text-sm font-medium transition-colors duration-150 ${
+              className={`relative z-10 rounded-full px-4 py-2 md:px-3 lg:px-4 text-sm font-medium transition-colors duration-150 ${
                 activePageKey === pageKey
                   ? 'bg-white text-[#1e1b4b] shadow-sm'
                   : 'text-white/90 hover:text-white'
@@ -169,7 +169,7 @@ export default function SiteHeader({ activePageKey }) {
             {businessDetails.phones.primary.display}
           </a>
           <Link to={getPagePath('Contact')}>
-            <Button className="h-10 rounded-full bg-[#b91c1c] px-5 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(127,29,29,0.2)] hover:bg-[#991b1b]">
+            <Button className="h-10 rounded-full bg-[#b91c1c] px-5 md:px-4 lg:px-5 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(127,29,29,0.2)] hover:bg-[#991b1b]">
               Book a Consultation
             </Button>
           </Link>

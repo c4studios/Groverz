@@ -7,7 +7,7 @@ export default function BrandMark({ className = '', context = 'header' }) {
     context === 'footer'
       ? 'w-[220px] sm:w-[270px] lg:w-[300px]'
       : context === 'header'
-        ? 'w-[180px] sm:w-[220px] lg:w-[250px]'
+        ? 'w-[180px] sm:w-[220px] md:w-[200px] lg:w-[250px]'
         : 'w-[170px] sm:w-[210px]';
 
   return (
