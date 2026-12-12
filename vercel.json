@@ -27,7 +27,11 @@
   ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/:page(About|about|Services|services|Contact|contact|Home|home)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/:page(About|about|Services|services|Contact|contact|Home|home)/",
       "destination": "/index.html"
     }
   ]
